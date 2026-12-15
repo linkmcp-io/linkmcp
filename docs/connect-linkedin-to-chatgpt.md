@@ -1,6 +1,6 @@
 # Can ChatGPT Access LinkedIn? Yes - Here's How (2026)
 
-**Short answer:** ChatGPT cannot browse LinkedIn by itself (LinkedIn blocks it), but it can use LinkedIn through an MCP connector. LinkMCP gives ChatGPT 35 LinkedIn tools through your own LinkedIn account: profile and company lookups, people search, messages, posts and comments (also as your company page), invitations, and email and phone finding.
+**Short answer:** ChatGPT cannot browse LinkedIn by itself (LinkedIn blocks it), but it can use LinkedIn through an MCP connector. LinkMCP gives ChatGPT 35 LinkedIn tools through your own LinkedIn account: profile and company lookups, people search, messages, posts and comments (also as your company page), invitations, and email finding.
 
 **[Start your free 7-day trial](https://app.linkmcp.io/login?from=chatgpt&utm_source=github&utm_medium=guide&utm_content=chatgpt)** - no card. Setup takes about a minute.
 
@@ -22,7 +22,7 @@ Add LinkMCP in ChatGPT on the web, in **Plugins**. We saw **Add custom MCP serve
 
 ## What works in the free trial
 
-Profile and company lookups, the posts and comments of people and companies, and email and phone finding work at once. To act as yourself on LinkedIn (people search, inbox, invitations, posting, company pages), subscribe and connect your LinkedIn account once in the LinkMCP web app.
+Profile and company lookups, the posts and comments of people and companies, and email finding work at once. To act as yourself on LinkedIn (people search, inbox, invitations, posting, company pages), subscribe and connect your LinkedIn account once in the LinkMCP web app.
 
 ## Example prompts that work
 
@@ -48,6 +48,6 @@ You can, but you lose search, messaging, bulk lookups, engagement data, your own
 
 ## Account risk
 
-Every action has rate limits (Cautious tier by default), new or quiet accounts start with a warm-up limit for connection requests, every plan has a hard monthly usage cap, and sessions are managed (no browser extension, nothing running on your machine). As with any tool that acts on LinkedIn for you, a restriction cannot be ruled out completely; these limits keep the risk low. LinkMCP is not affiliated with LinkedIn. Details: [app.linkmcp.io/security](https://app.linkmcp.io/security)
+Every action has rate limits (Cautious tier by default), new or quiet accounts start with a warm-up limit for connection requests, every plan has a hard monthly usage cap, and sessions are managed (no browser extension, nothing running on your machine). As with any tool that acts on LinkedIn for you, a restriction cannot be ruled out completely; these limits keep the risk low. LinkMCP is not affiliated with LinkedIn. Details: [linkmcp.io/security](https://linkmcp.io/security)
 
 **See also:** [Will my LinkedIn get banned? Automation risk, honestly](./will-my-linkedin-get-banned.md)

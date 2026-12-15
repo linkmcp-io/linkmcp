@@ -1,19 +1,19 @@
 # How to Use LinkedIn in Make.com with AI (via MCP)
 
-**Short answer:** Make.com ships a native **MCP Client** app. Point it at LinkMCP and every Make scenario gets 35 LinkedIn tools - profiles, people search, connections, messaging, posts, enrichment - with no custom app to install.
+**Short answer:** Make.com ships a native **MCP Client** app. Point it at LinkMCP and every Make scenario gets 36 LinkedIn tools - profiles, people search, connections, messaging, posts, enrichment - with no custom app to install.
 
 **[Start your free 7-day trial](https://app.linkmcp.io/login?from=make&utm_source=github&utm_medium=guide&utm_content=make)** - no card. Setup takes about a minute.
 
 ## Setup (native MCP Client app)
 
-1. Create a LinkMCP account at [app.linkmcp.io](https://app.linkmcp.io) and create an access key under **API Keys**.
+1. Create a LinkMCP account at [app.linkmcp.io](https://app.linkmcp.io/login) and create an access key under **API Keys**.
 2. In your Make scenario, add an **MCP Client** module. Two module types:
    - **Call a tool** - run one specific LinkMCP tool as a deterministic step (e.g. enrich a profile, send a connection request).
    - **Execute an action with AI** - let an LLM pick the right LinkMCP tool for the step.
 3. Create the connection -> **+ new MCP server**:
    - **Server URL:** `https://app.linkmcp.io/api/mcp?ref=github-make`
    - **API key / token:** your LinkMCP Personal Access Token
-4. All 35 tools are now available in the scenario.
+4. All 36 tools are now available in the scenario.
 
 > Make's MCP features require a **Core plan or above** (not the Free tier).
 
@@ -36,6 +36,6 @@ Import any of these into Make with one click, paste your LinkMCP token, and run:
 
 - The same MCP endpoint + token works in **n8n, Zapier, Claude, ChatGPT, Cursor, or any MCP client**.
 - Rate limits are enforced server-side, so an over-eager scenario is slowed down or stopped. As with any tool that acts on LinkedIn for you, a restriction cannot be ruled out completely; these limits keep the risk low.
-- Full tool reference: [app.linkmcp.io/llms-full.txt](https://app.linkmcp.io/llms-full.txt)
+- Full tool reference: [linkmcp.io/llms-full.txt](https://linkmcp.io/llms-full.txt)
 
 **See also:** [Connect LinkedIn to n8n](./connect-linkedin-to-n8n.md) - [Will my LinkedIn get banned?](./will-my-linkedin-get-banned.md)

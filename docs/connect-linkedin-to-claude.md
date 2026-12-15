@@ -1,12 +1,12 @@
 # How to Connect Claude to LinkedIn (Claude Desktop, Claude Code & claude.ai)
 
-**Short answer:** Claude can't access LinkedIn out of the box - but it can through an MCP server. LinkMCP is a hosted MCP server that gives Claude 35 LinkedIn tools (profiles, people search, messaging, posts, enrichment) through your own LinkedIn account, with managed sessions and rate limits on every action. Setup takes about 60 seconds.
+**Short answer:** Claude can't access LinkedIn out of the box - but it can through an MCP server. LinkMCP is a hosted MCP server that gives Claude 36 LinkedIn tools (profiles, people search, messaging, posts, enrichment) through your own LinkedIn account, with managed sessions and rate limits on every action. Setup takes about 60 seconds.
 
 **[Start your free 7-day trial](https://app.linkmcp.io/login?from=claude&utm_source=github&utm_medium=guide&utm_content=claude)** - no card. Setup takes about a minute.
 
 ## Claude Desktop / claude.ai (custom connector)
 
-1. Create a LinkMCP account at [app.linkmcp.io](https://app.linkmcp.io) (free 7-day trial, no credit card). The guided setup detects your client and walks you through it. Connecting your own LinkedIn account needs a paid plan.
+1. Create a LinkMCP account at [app.linkmcp.io](https://app.linkmcp.io/login) (free 7-day trial, no credit card). The guided setup detects your client and walks you through it. Connecting your own LinkedIn account needs a paid plan.
 2. In Claude: **Settings → Connectors → Add custom connector** and paste:
    ```
    https://app.linkmcp.io/api/mcp?ref=github-claude
@@ -31,7 +31,7 @@ Then authenticate via the OAuth flow on first use, or set a PAT.
 - Content: *"Who reacted to my latest post? Which ones match my ICP?"*
 - Enrichment: *"Find the work email for <name> at <company>."*
 
-Full tool catalog: [35 tools](https://app.linkmcp.io/llms.txt)
+Full tool catalog: [36 tools](https://linkmcp.io/llms.txt)
 
 ## Can this put my LinkedIn account at risk?
 
@@ -43,6 +43,6 @@ The **Cautious tier is the default** (daily limits and pacing on every action), 
 
 **Do I need my LinkedIn password in Claude?** No. You connect LinkedIn once in the LinkMCP dashboard; Claude only ever sees the MCP tools.
 
-**What does it cost?** 7-day free trial, then paid plans sized by usage - see [pricing](https://app.linkmcp.io/#pricing).
+**What does it cost?** 7-day free trial, then paid plans sized by usage - see [pricing](https://linkmcp.io/#pricing).
 
 **See also:** [Will my LinkedIn get banned? Automation risk, honestly](./will-my-linkedin-get-banned.md)
